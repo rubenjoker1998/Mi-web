@@ -30,7 +30,7 @@
     <div class="logo">í</div>
     <h1>Política de privacidad de Interínity</h1>
   </header>
-  <p class="fecha">Última actualización: 14 de diciembre de 2026</p>
+  <p class="fecha">Última actualización: 15 de diciembre de 2026</p>
 
   <div class="nota">
     <strong>En resumen:</strong> Interínity no tiene servidor, no pide cuentas, no muestra publicidad y no usa herramientas de
@@ -41,7 +41,7 @@
   <p>
     Interínity es una aplicación desarrollada por <strong>RUBÉN ALBALÁ PUERTO</strong>, que puedes contactar en
     <a href="mailto:rubenalbala1@outlook.es">rubenalbala1@outlook.es</a>. Interínity no es una aplicación oficial: no pertenece a la Comunidad de Madrid,
-    a la Junta de Extremadura ni a ninguna otra administración, ni cuenta con su respaldo.
+    a la Junta de Extremadura, a la Junta de Andalucía ni a ninguna otra administración, ni cuenta con su respaldo.
   </p>
 
   <h2>2. Qué datos tuyos usa la app y para qué</h2>
@@ -49,6 +49,8 @@
     <tr><th>Dato</th><th>Para qué se usa</th><th>Dónde se guarda</th></tr>
     <tr><td>Nombre y apellidos que escribes (opcional)</td><td>Encontrar tu posición en la lista oficial de tu especialidad y saber si una adjudicación es para ti.</td><td>Solo en tu móvil</td></tr>
     <tr><td>Comunidad, cuerpo y especialidad de cada lista</td><td>Descargar la lista, los puestos, las adjudicaciones y las noticias que te corresponden.</td><td>Solo en tu móvil</td></tr>
+    <tr><td>Andalucía: tu número de orden en la bolsa y las provincias que has elegido (opcional)</td><td>Calcular cuánta gente puede haber por delante de ti y mostrar tu situación en el mapa de provincias.</td><td>Solo en tu móvil</td></tr>
+    <tr><td>Andalucía: tu «situación en tiempo real» según SIPRI (opcional, si usas el botón de leer tu posición)</td><td>Mostrarte esa cifra en la app. Solo se guardan el número de orden y la situación en tiempo real que lee la app.</td><td>Solo en tu móvil</td></tr>
     <tr><td>Municipio de referencia (opcional)</td><td>Calcular la distancia en línea recta a los puestos. No se usa la ubicación GPS del teléfono.</td><td>Solo en tu móvil</td></tr>
     <tr><td>Histórico de posiciones, ajustes y avisos ya enviados</td><td>Mostrar tu evolución, estimar cuándo te llegará el turno y no repetir avisos.</td><td>Solo en tu móvil</td></tr>
   </table>
@@ -61,7 +63,8 @@
   <ul>
     <li>PADI, de la Comunidad de Madrid (gestiona.comunidad.madrid y gestiona7.madrid.org), y el directorio de centros del portal de datos abiertos de la Comunidad de Madrid.</li>
     <li>El sistema de llamamientos y Profex, de la Junta de Extremadura (pdocente.educarex.es y profex.educarex.es).</li>
-    <li>Los canales de noticias de la Comunidad de Madrid (comunidad.madrid), el Diario Oficial de Extremadura (doe.juntaex.es) y los datos abiertos del Boletín Oficial del Estado (boe.es).</li>
+    <li>SIPRI, el sistema de provisión de interinidades de la Junta de Andalucía (sipri.juntadeandalucia.es): convocados, plazas y adjudicados de cada convocatoria. La bolsa completa de Andalucía no es pública, por eso la app no la descarga.</li>
+    <li>Los canales de noticias de la Comunidad de Madrid (comunidad.madrid), el Diario Oficial de Extremadura (doe.juntaex.es), el Boletín Oficial de la Junta de Andalucía (BOJA) y las noticias de la Junta de Andalucía (juntadeandalucia.es), y los datos abiertos del Boletín Oficial del Estado (boe.es).</li>
   </ul>
   <p>
     Como en cualquier visita a una web, esos servidores reciben la dirección IP de tu conexión. Su tratamiento se rige por las
@@ -71,40 +74,60 @@
     Las listas oficiales incluyen nombres de otras personas. La app los usa únicamente en tu móvil para calcular posiciones y
     para sugerirte nombres mientras escribes el tuyo al crear una lista (esas sugerencias no se guardan). Además,
     para reducir al mínimo estos datos, <strong>no guarda los nombres de las demás personas</strong> (solo su número de orden y su
-    situación en la lista), descarta los fragmentos de DNI que aparecen en algunas listas y muestra las adjudicaciones por número de
+    situación en la lista; en Andalucía, para reconocer a la misma persona entre una convocatoria y otra, guarda únicamente una huella numérica irreversible que no permite recuperar el nombre ni el DNI, y la borra a las tres semanas), descarta los fragmentos de DNI que aparecen en algunas listas y muestra las adjudicaciones por número de
     orden, sin nombres.
   </p>
 
-  <h2>4. Permisos del teléfono</h2>
+  <h2>4. Andalucía: leer tu posición en SIPRI (opcional)</h2>
+  <p>
+    La bolsa completa de Andalucía solo la puede consultar cada persona identificándose en SIPRI. Por eso la app ofrece un botón
+    opcional, «Leer mi posición en SIPRI», que abre dentro de la app la web oficial de SIPRI. Funciona así:
+  </p>
   <ul>
-    <li><strong>Internet:</strong> para descargar la información pública descrita arriba.</li>
+    <li><strong>Tú inicias sesión en la web oficial</strong> (con IdEA, localizador, Cl@ve u otro sistema que ofrezca la Junta). La app no te pide, no ve, no guarda y no envía tu usuario, tu contraseña ni tus códigos.</li>
+    <li>Solo cuando pulsas «Leer mi posición», la app lee el texto de la página que tienes en pantalla, <strong>en tu móvil</strong>, para buscar tu orden en bolsa y tu situación en tiempo real. Te muestra lo que ha encontrado y solo se guarda si confirmas.</li>
+    <li>De esa página <strong>solo se guardan esos dos datos</strong>. El resto del texto (incluidos tu nombre y tu DNI) no se guarda ni se envía a ningún sitio.</li>
+    <li>Al cerrar esa pantalla, la app borra las cookies de la sesión, así que no queda abierta tu sesión en SIPRI.</li>
+    <li>Esa ventana solo permite navegar por webs de la administración (juntadeandalucia.es, gob.es y seg-social.es). Como en cualquier visita a una web, esos servidores reciben tu dirección IP y los datos que tú mismo introduces en ellos; se rigen por sus propias políticas.</li>
+    <li>Es totalmente opcional: sin ella, la app sigue funcionando con tu número de orden escrito a mano.</li>
+  </ul>
+
+  <h2>5. Permisos del teléfono</h2>
+  <ul>
+    <li><strong>Internet:</strong> para descargar la información pública descrita arriba y para abrir SIPRI si usas el botón opcional de Andalucía.</li>
     <li><strong>Notificaciones:</strong> para avisarte de puestos, adjudicaciones, cambios de posición, plazos y noticias. Puedes desactivarlas en la app o en los ajustes del teléfono.</li>
     <li><strong>Ejecutarse al iniciar el teléfono:</strong> solo para volver a programar la comprobación automática en segundo plano después de reiniciar.</li>
   </ul>
 
-  <h2>5. Compartir y exportar</h2>
+  <h2>6. Compartir y exportar</h2>
   <p>
     Si usas las opciones de exportar a Excel, compartir la app o abrir un mapa o una web, la app se lo pasa a la aplicación que tú
     elijas (hoja de cálculo, mensajería, navegador o mapas). A partir de ahí se aplica la política de esa aplicación.
   </p>
 
-  <h2>6. Cuánto tiempo se guardan los datos</h2>
+  <h2>7. Cuánto tiempo se guardan los datos</h2>
   <p>
     Mientras tengas la app instalada. Puedes borrar una lista y todos sus datos desde «Mis listas», y borrar todo desinstalando la
     app o vaciando sus datos en los ajustes del teléfono.
   </p>
 
-  <h2>7. Tus derechos</h2>
+  <h2>8. Tus derechos</h2>
   <p>
     Como los datos solo están en tu móvil, tú decides en todo momento sobre ellos: puedes consultarlos, cambiarlos o borrarlos desde
     la propia app. Para cualquier duda sobre privacidad puedes escribir a <a href="mailto:rubenalbala1@outlook.es">rubenalbala1@outlook.es</a>. También puedes
     reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">www.aepd.es</a>).
   </p>
 
-  <h2>8. Menores</h2>
+  <h2>9. Menores</h2>
   <p>La app está pensada para personal docente y no está dirigida a menores de edad.</p>
 
-  <h2>9. Cambios en esta política</h2>
+  <h2>10. Fuentes y reutilización de información</h2>
+  <p>
+    Parte de la información procede de webs oficiales. En Andalucía: «Información obtenida del Portal de la Junta de Andalucía».
+    Esta mención no implica respaldo de la Junta de Andalucía a la app.
+  </p>
+
+  <h2>11. Cambios en esta política</h2>
   <p>
     Si la app cambia la forma en que trata los datos, esta página se actualizará y se indicará la fecha de la última modificación.
   </p>
